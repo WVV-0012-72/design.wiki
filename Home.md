@@ -1,1 +1,23 @@
-Welcome to the design wiki!
+We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968) hackathon.
+
+[TBD: VISION]
+Lorem Ipsum Ad Dolor Site Amet...
+
+[TBD: TECH DESCRIPTION HIGH LEVEL]
+This projects aims to create a population density measurement system that can then serve downstream applications through raw data, historical statistics and graphical representation.
+
+[TBD: ADD NICE-ISH PICTURE]
+
+## Tech Overview
+This system can be seen as a simple three-stage pipeline:
+* [Data Acquisition](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Data-Acquisition)
+* [Data Porcessing & Aggregation](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Data-Processing)
+* [Data Display](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Data-Display-Frontend(s))
+
+Also, the aggregated data and frontend can be leveraged by [Downstream Applications](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Downstream-Applications)
+
+
+## Resources
+* [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968)
+* [Slack Channel](https://app.slack.com/client/T0104UWB020/C01053XDKMZ)
+* [DEVPOST](https://devpost.com/software/0012_social_distancing_72_abstand_wahren#updates)

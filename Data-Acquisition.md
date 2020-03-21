@@ -1,0 +1,1 @@
+Design & Ideas for the Data Acquisition Frontend(s) go here
