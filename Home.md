@@ -7,7 +7,7 @@ App Design v2 - (c) @Kathrin Koehler
   </a>
 </p>
 
-Wifi Acquisition Frontend, local monitoring - (c) @ottmar
+Wifi Acquisition Frontend, local monitoring - (c) @Ottmar Amann
 <p align="center">
  <a href="https://raw.githubusercontent.com/WVV-0012-72/design/master/StayOrGo_fBoard.png">
   <img src="https://github.com/WVV-0012-72/design/blob/master/StayOrGo_fBoard.png?raw=true" width="650">
