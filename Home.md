@@ -6,7 +6,7 @@ Lorem Ipsum Ad Dolor Site Amet...
 [TBD: TECH DESCRIPTION HIGH LEVEL]
 This projects aims to create a population density measurement system that can then serve downstream applications through raw data, historical statistics and graphical representation.
 
-### Features (targeted)
+### Features (work in progress, and planned/idea)
 * live monitoring of areas of interest
   * intuitive graphical representation of population density
   * thresholds for maximum density => green/yellow/red
