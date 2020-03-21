@@ -11,7 +11,7 @@ This projects aims to create a population density measurement system that can th
 ## Tech Overview
 This system can be seen as a simple three-stage pipeline:
 * [Data Acquisition](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Data-Acquisition)
-* [Data Porcessing & Aggregation](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Data-Processing)
+* [Data Aggregation, Processing](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Data-Processing)
 * [Data Display](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Data-Display-Frontend(s))
 
 Also, the aggregated data and frontend can be leveraged by [Downstream Applications](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Downstream-Applications)
