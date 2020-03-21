@@ -16,6 +16,9 @@ This system can be seen as a simple three-stage pipeline:
 
 Also, the aggregated data and frontend can be leveraged by [Downstream Applications](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Downstream-Applications)
 
+## TBD
+*Separate Repositories for the various architecture components (?)
+
 
 ## Resources
 * [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968)
