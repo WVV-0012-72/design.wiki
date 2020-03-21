@@ -1,19 +1,13 @@
 We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968) hackathon.
 
 <p align="center">
-  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_Push.jpg" width="250"/>
-  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_Detail.jpg" width="250"/>
+  <a href="https://github.com/WVV-0012-72/design/blob/master/ui_design/200321_social_distance_heatmap_V2.jpg">
+    <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/200321_social_distance_heatmap_V2.jpg" width="500"/>
+  </a>
 </p>
 
-
 <p align="center">
-  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/01_start.jpg" width="150"/>
-  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/02_menue_open.jpg" width="150"/>
-  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_map01.jpg" width="150"/>
-  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_map02.jpg" width="150"/>
-</p>
-<p align="center">
- <img src="https://github.com/WVV-0012-72/design/blob/master/StayOrGo_fBoard.png">
+ <img src="https://github.com/WVV-0012-72/design/blob/master/StayOrGo_fBoard.png" width="500">
 </p>
 # Vision
 This project aims to create a population or crowd density measurement system that can be employed locally, e.g. within a large store, or regionally for e.g. a city's parks and squares.
