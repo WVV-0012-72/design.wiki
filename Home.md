@@ -17,7 +17,7 @@ This system can be seen as a simple three-stage pipeline:
 Also, the aggregated data and frontend can be leveraged by [Downstream Applications](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Downstream-Applications)
 
 Looks kinda like this:
-![](https://i.ibb.co/sPCw11v/tech-overview.png)
+![](https://github.com/WVV-0012-72/design/blob/master/tech%20overview.png)
 
 ## TBD
 *Separate Repositories for the various architecture components (?)
