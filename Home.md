@@ -12,7 +12,9 @@ We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/c
   <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_map01.jpg" width="150"/>
   <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_map02.jpg" width="150"/>
 </p>
-
+<p align="center">
+![Online Werte](http://95.179.161.77/freeboard/?load=dashboard.json)
+</p>
 # Vision
 This project aims to create a population or crowd density measurement system that can be employed locally, e.g. within a large store, or regionally for e.g. a city's parks and squares.
 This data, combined with thresholds for a maximum density/crowd size - e.g. maximum 100 people within a store -, can then be utilised for more efficient crowd control
