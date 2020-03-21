@@ -1,6 +1,10 @@
 We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968) hackathon.
 
-![](https://github.com/WVV-0012-72/design/blob/master/HL%20overview.png)
+<p align="center">
+  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_Push.jpg" width="300"/>
+  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/02_menue_open.jpg" width="300"/>
+  <img src="https://github.com/WVV-0012-72/design/blob/master/HL%20overview.png" width="450"/>
+</p>
 
 # Vision
 This project aims to create a population or crowd density measurement system that can be employed locally, e.g. within a large store, or regionally for e.g. a city's parks and squares.
@@ -22,6 +26,7 @@ Other acquisition frontends like bluetooth or a dedicated smartphone app are as 
   * support anonymized (live) cell tower data (idea)
   * support BT sniffing data (idea)
 * management of acquisition frontends (idea)
+
 
 ## Tech Overview
 This system can be seen as a simple three-stage pipeline:
