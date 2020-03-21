@@ -1,14 +1,14 @@
 We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968) hackathon.
 
 # Vision
-This project aims to create a population density measurement system that can be employed locally (e.g. within a large store) or regionally (e.g. within a city's parks and squares).
+This project aims to create a population or crowd density measurement system that can be employed locally, e.g. within a large store, or regionally for e.g. a city's parks and squares.
+This data, combined with thresholds for a maximum density/crowd size - e.g. maximum 100 people within a store -, can then be utilised for more efficient crowd control
+
 Data collected and derived will be made available via graphical user interfaces and will be made available to downstream applications.
 
-The system supports management and acquisition of population density data using multiple and diverse acquisition frontends.
+The system supports management and acquisition of population/crowd sized through multiple and diverse acquisition frontends, like dedicated monitoring WIFI access points that leverage the fact that nowadays nearly everyone is carrying a smartphone at all times.
+Other acquisition frontends like bluetooth or a dedicated smartphone app are as conceivable, as the utilisation of anonymised cellphone data that may be provided by ISPs like Deutsche Telekom.
 
-
-[TBD: TECH DESCRIPTION HIGH LEVEL]
-This projects aims to create a population density measurement system that can then serve downstream applications through raw data, historical statistics and graphical representation.
 
 ### Features (work in progress, and planned/idea)
 * live monitoring of areas of interest
