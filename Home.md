@@ -1,5 +1,7 @@
 We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968) hackathon.
 
+![](https://github.com/WVV-0012-72/design/blob/master/HL%20overview.png)
+
 # Vision
 This project aims to create a population or crowd density measurement system that can be employed locally, e.g. within a large store, or regionally for e.g. a city's parks and squares.
 This data, combined with thresholds for a maximum density/crowd size - e.g. maximum 100 people within a store -, can then be utilised for more efficient crowd control
