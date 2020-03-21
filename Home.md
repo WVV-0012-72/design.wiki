@@ -1,7 +1,11 @@
 We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968) hackathon.
 
-[TBD: VISION]
-Lorem Ipsum Ad Dolor Site Amet...
+# Vision
+This project aims to create a population density measurement system that can be employed locally (e.g. within a large store) or regionally (e.g. within a city's parks and squares).
+Data collected and derived will be made available via graphical user interfaces and will be made available to downstream applications.
+
+The system supports management and acquisition of population density data using multiple and diverse acquisition frontends.
+
 
 [TBD: TECH DESCRIPTION HIGH LEVEL]
 This projects aims to create a population density measurement system that can then serve downstream applications through raw data, historical statistics and graphical representation.
