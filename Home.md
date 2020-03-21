@@ -13,6 +13,7 @@ Wifi Acquisition Frontend, local monitoring - (c) @ottmar
   <img src="https://github.com/WVV-0012-72/design/blob/master/StayOrGo_fBoard.png?raw=true" width="650">
  </a>
 </p>
+
 # Vision
 This project aims to create a population or crowd density measurement system that can be employed locally, e.g. within a large store, or regionally for e.g. a city's parks and squares.
 This data, combined with thresholds for a maximum density/crowd size - e.g. maximum 100 people within a store -, can then be utilised for more efficient crowd control
