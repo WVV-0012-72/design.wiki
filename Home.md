@@ -4,7 +4,6 @@ We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/c
   <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_Push.jpg" width="250"/>
   <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/02_menue_open.jpg" width="250"/>
   <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_Detail.jpg" width="250"/>
-  <img src="https://github.com/WVV-0012-72/design/blob/master/HL%20overview.png"/>
 </p>
 
 # Vision
@@ -37,14 +36,19 @@ This system can be seen as a simple three-stage pipeline:
 
 Also, the aggregated data and frontend can be leveraged by [Downstream Applications](https://github.com/michael-lenz/WVV_-72_crowd_density/wiki/Downstream-Applications)
 
-Looks kinda like this:
-![](https://github.com/WVV-0012-72/design/blob/master/tech%20overview.png)
+<p align="center">
+  <img src="https://github.com/WVV-0012-72/design/blob/master/HL%20overview.png"/>
+  <img src="https://github.com/WVV-0012-72/design/blob/master/tech%20overview.png"/>
+</p>
+
 
 ## TBD
 *Separate Repositories for the various architecture components (?)
 
 
 ## Resources
+UI Designs: https://github.com/WVV-0012-72/design/tree/master/ui_design
+
 * [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/coronavirus/wir-vs-virus-1731968)
 * [Slack Channel](https://app.slack.com/client/T0104UWB020/C01053XDKMZ)
 * [DEVPOST](https://devpost.com/software/0012_social_distancing_72_abstand_wahren#updates)
