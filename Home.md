@@ -6,7 +6,16 @@ Lorem Ipsum Ad Dolor Site Amet...
 [TBD: TECH DESCRIPTION HIGH LEVEL]
 This projects aims to create a population density measurement system that can then serve downstream applications through raw data, historical statistics and graphical representation.
 
-[TBD: ADD NICE-ISH PICTURE]
+### Features (targeted)
+* live monitoring of areas of interest
+  * intuitive graphical representation of population density
+  * thresholds for maximum density => green/yellow/red
+* support for multiple and diverse acquisition frontends
+  * wifi sniffing data (work in progress)
+  * support smartphone app as downstream application and for data acquisition (idea)
+  * support anonymized (live) cell tower data (idea)
+  * support BT sniffing data (idea)
+* management of acquisition frontends (idea)
 
 ## Tech Overview
 This system can be seen as a simple three-stage pipeline:
