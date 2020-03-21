@@ -3,7 +3,8 @@ We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/c
 <p align="center">
   <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_Push.jpg" width="300"/>
   <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/02_menue_open.jpg" width="300"/>
-  <img src="https://github.com/WVV-0012-72/design/blob/master/HL%20overview.png" width="450"/>
+  <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/03_Ort_Detail.jpg" width="300"/>
+  <img src="https://github.com/WVV-0012-72/design/blob/master/HL%20overview.png"/>
 </p>
 
 # Vision
