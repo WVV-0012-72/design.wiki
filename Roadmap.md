@@ -4,7 +4,7 @@ For industrialisation there are a number of options and tasks:
 HTML5 based mobile application for IoS and Android
 Integration of a mapping tool eg GoogleMaps
 
-
+# Backend Integration Enterprise Network Management Systems
 For the backend collection of data from network management systems of the owners of the endpoints that are interesting for Social Distancing (supermarkets, Pharmacies). All that is required is: 
 * a stream or feed of the number of connections to the VPN endpoints, can be from a url or sent as flat file
 * a list of the endpoints and there addresses or GPS coordinates, this can be static
@@ -17,4 +17,23 @@ Source systems could be:
 * TeMIP
 * InfoVista
 
+# Carrier grade passive probe systems & carrier grade resource management platforms
+In order to manage networks effectively telco providers have to collect performance and signalling transaction data. This data can provide 'occupancy' statistics for network nodes: 2,3 & 4G. 
+* Network Resource Performance Management can provide Occupancy statistics for a Cell panel. 
+* Passive Probes are fine grade but near real time. Location update or APN events can be used to infer position. 
+
+Source systems: 
+Passive Probe among others: 
+* Viavi
+* Netscout
+* Anritsu Masterclaw
+* JDSU
+* Tektronix
+
+Resource Performance Management: 
+* Netcool
+* MyCom OSI
+* TEOCO 
+* HPOVO 
+* InfoVista
 
