@@ -38,3 +38,12 @@ Resource Performance Management:
 * HPOVO 
 * InfoVista
 
+# Scaling the backend
+In order to scale the design to a potentially massive workload (complete EU level). 
+* Use Kafka - Split incoming data into topics that can be split and combined based on geography. This layering allows separate DB's to be created that can be geography-specific. 
+* If DBs are hosted on cloud these can be split into Write masters and read copies so that downstream system reads do not impact the write speeds of the core databases. 
+
+# Backend for Frontend
+components can be hosted on Cloud and load balanced based on policy (AWS support a variety of application load balancing policies). 
+
+
