@@ -3,10 +3,6 @@ _Stay or Go?_ erfasst die Personenzahl in beliebig vielen Interessengebiete wie 
 * kritisch -> Try..
 * voll -> Stay!
 
-Das Design von _Stay or Go?_ ist vollständbig skalierbar:
-* die Anzahl der Interessengebieten ist abhängig von den verfügbaren Serverkapazitäten
-* die Anzahl der unterstützten Nutzern ist nur durch die Bandbreite begrenzt
-
 _Stay or Go?_ erfasst Menschen rein statistisch!
 * Erfassungsgeräte entfernen unmittelbar alle personenbezogenen Daten
 * Übertragung reiner Statistikwerte - Wo? Wann? Wie viele Menschen? - an das System
@@ -23,3 +19,6 @@ Pro Interessengebiet wird ein Erfassungsgerät benötigt; unterstützt werden:
 * ...
 
 Alle Daten zu Interessengebieten werden den Nutzern übersichtlich und intuitiv in der _Stay or Go?_ App angezeigt. Darüber hinaus können die Daten auch für Downstream-Anwendungen verfügbar gemacht werden, um z.B. Systeme für die Kundenflusssteuerung intelligenter zu machen.
+
+_Stay or Go?_ ist vollständbig skalierbar! 
+Die Zahl der überwachten Interessengebiete und die Zahl möglicher Nutzer hängen ausschließlich von verfügbaren Serverkapazitäten und Bandbreite ab. Zum gegenwärtigen Zeitpunkt existiert ein prototypisches System, welches mit wenig Mühe "in die Cloud" umgezogen werden kann.
