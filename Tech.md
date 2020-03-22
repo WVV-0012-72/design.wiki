@@ -8,16 +8,18 @@ Das Design von _Stay or Go?_ ist vollständbig skalierbar:
 * die Anzahl der unterstützten Nutzern ist nur durch die Bandbreite begrenzt
 
 _Stay or Go?_ erfasst Menschen rein statistisch!
-* Personenbezogene Daten werden direkt im Erfassungsgerät entfernt
-* Keine weitere Anonymisierung oder Pseudonymisierung nötig. Personenbezogene Daten landen nicht im Internet!
+* Erfassungsgeräte entfernen unmittelbar alle personenbezogenen Daten
+* Übertragung reiner Statistikwerte - Wo? Wann? Wie viele Menschen? - an das System
+  * Keine weitere Anonymisierung oder Pseudonymisierung nötig.
+  * Personenbezogene Daten landen nicht im Internet!
 * Historische Daten zum Verlauf sind verfügbar, wodurch intelligente Prognosen möglich werden
 
-Pro Interessengebiet wird ein Erfassungsgerät benötigt. Unterstützt werden:
+Pro Interessengebiet wird ein Erfassungsgerät benötigt; unterstützt werden:
 * Passive Erfassung von Smartphones via WLAN Sniffer - IMPLEMENTIERT!
-* Passive Erfassung über bestehende WLAN Access Points - Idee
-* Passive Erfassung von Bluetooth Geräten - Idee
 * Aktive Erfassung über _Stay or Go?_ App - Idee
 * Import der Daten von Anbietern wie der Deutschen Telekom AG - Idee
+* Passive Erfassung über bestehende WLAN Access Points - Idee
+* Passive Erfassung von Bluetooth Geräten - Idee
 * ...
 
 Alle Daten zu Interessengebieten werden den Nutzern übersichtlich und intuitiv in der _Stay or Go?_ App angezeigt. Darüber hinaus können die Daten auch für Downstream-Anwendungen verfügbar gemacht werden, um z.B. Systeme für die Kundenflusssteuerung intelligenter zu machen.
