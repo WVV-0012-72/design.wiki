@@ -1,1 +1,23 @@
-asdf
+_Stay or Go?_ erfasst die Personenzahl in beliebig vielen Interessengebiete wie Apotheken, Supermärkten, Parks, ... Für jedes überwachte Gebiet, werden Grenzwerte für Personenzahl definiert und überwacht, die von den örtlichen Gegebenheiten abhängen
+* unbedenklich -> Go!
+* kritisch -> Try..
+* voll -> Stay!
+
+Das Design von _Stay or Go?_ ist vollständbig skalierbar:
+* die Anzahl der Interessengebieten ist abhängig von den verfügbaren Serverkapazitäten
+* die Anzahl der unterstützten Nutzern ist nur durch die Bandbreite begrenzt
+
+_Stay or Go?_ erfasst Menschen rein statistisch!
+* Personenbezogene Daten werden direkt im Erfassungsgerät entfernt
+* Keine weitere Anonymisierung oder Pseudonymisierung nötig. Personenbezogene Daten landen nicht im Internet!
+* Historische Daten zum Verlauf sind verfügbar, wodurch intelligente Prognosen möglich werden
+
+Pro Interessengebiet wird ein Erfassungsgerät benötigt. Unterstützt werden:
+* Passive Erfassung von Smartphones via WLAN Sniffer - IMPLEMENTIERT!
+* Passive Erfassung über bestehende WLAN Access Points - Idee
+* Passive Erfassung von Bluetooth Geräten - Idee
+* Aktive Erfassung über _Stay or Go?_ App - Idee
+* Import der Daten von Anbietern wie der Deutschen Telekom AG - Idee
+* ...
+
+Alle Daten zu Interessengebieten werden den Nutzern übersichtlich und intuitiv in der _Stay or Go?_ App angezeigt. Darüber hinaus können die Daten auch für Downstream-Anwendungen verfügbar gemacht werden, um z.B. Systeme für die Kundenflusssteuerung intelligenter zu machen.
