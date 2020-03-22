@@ -2,8 +2,8 @@ We are part of the [#WirVsVirus](https://www.bundesregierung.de/breg-de/themen/c
 
 App Design v2 - (c) @Kathrin Koehler
 <p align="center">
-  <a href="https://raw.githubusercontent.com/WVV-0012-72/design/master/ui_design/200321_social_distance_heatmap_V2.jpg">
-    <img src="https://github.com/WVV-0012-72/design/blob/master/ui_design/200321_social_distance_heatmap_V2.jpg?raw=true" width="650"/>
+  <a href="https://raw.githubusercontent.com/WVV-0012-72/design/master/ui_design/v2/200321_social_distance_heatmap_V2.jpg">
+    <img src="https://raw.githubusercontent.com/WVV-0012-72/design/master/ui_design/v2/200321_social_distance_heatmap_V2.jpg?raw=true" width="650"/>
   </a>
 </p>
 
