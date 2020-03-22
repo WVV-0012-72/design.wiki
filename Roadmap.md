@@ -4,6 +4,16 @@ For industrialisation there are a number of options and tasks:
 HTML5 based mobile application for IoS and Android and PC based browsers
 * Integration of a mapping tool eg GoogleMaps
 * Should be simple and lightweight so that older devices and people without a Smart Phone are not excluded. 
+* as far as possible the app should not require a high level of literacy
+* multi-language support should be built in for at least English, German, Turkish, Russian French and Spanish. Language support should be baked in, retro fitting does not work. 
+* A nice to have would be a whitelabel App that enterprises, governments or NGO's can rebrand
+
+# API -ification 
+While Stay or Go provides an own App it is a public service as such other users should be able to access the system and develop their own apps. An API and with key based authentication will be provided to trusted parties. 
+
+# managing support and maintenance costs
+API -usage and whitelabel app usage could be in exchange for a nominal fee. 
+NOTE: this is a public service app so data monetisation of users would not be supported
 
 # Backend Integration Enterprise Network Management Systems
 For the backend collection of data from network management systems of the owners of the endpoints that are interesting for Social Distancing (supermarkets, Pharmacies). All that is required is: 
